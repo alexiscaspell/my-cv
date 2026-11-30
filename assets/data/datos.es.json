@@ -244,6 +244,12 @@
     ],
     "certificaciones": [
         {
+            "nombre": "CKA: Certified Kubernetes Administrator",
+            "emisor": "The Linux Foundation",
+            "badge": "assets/images/badges/cka.png",
+            "url": "https://www.credly.com/badges/5c5c4d35-a431-40d2-b5ba-ccc24cba1369/public_url"
+        },
+        {
             "nombre": "AWS Certified Solutions Architect - Associate",
             "emisor": "Amazon Web Services",
             "badge": "assets/images/badges/aws-sa.png",
