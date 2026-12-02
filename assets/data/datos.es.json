@@ -10,6 +10,20 @@
     "proyectosDescripcion": "Proyectos personales que refuerzan mi perfil de plataforma, automatización e infraestructura:",
     "habilidadesDescripcion": "Habilidades técnicas",
     "descripcion": "Platform Engineer con más de 9 años de trayectoria, iniciada en desarrollo de software (backends Java/Spring, servicios Python y aplicaciones full-stack) y consolidada en infraestructura cloud, DevOps e ingeniería de plataforma. Especializado en CI/CD, Kubernetes, GitOps e Infrastructure as Code (IaC), con experiencia diseñando y operando entornos productivos de alta criticidad.\n\nExperiencia liderando migraciones de infraestructura y CI/CD, optimizando pipelines y desarrollando herramientas que mejoran la confiabilidad y la eficiencia de los despliegues.",
+    "usoIa": [
+        {
+            "lugar": "Bitso",
+            "detalle": "La usé en Cursor y Claude como herramienta de trabajo completa: para diseñar, escribir documentos, analizar soluciones y automatizar las tareas diarias. Armé skills propias para que el asistente siguiera mi forma de trabajar y usé MCPs con el contexto del código y las herramientas."
+        },
+        {
+            "lugar": "Teracloud",
+            "detalle": "La usé para scripting, módulos de Terraform y pipelines. Empecé con ChatGPT y Gemini y fui pasando ese desarrollo a Cursor."
+        },
+        {
+            "lugar": "Redbee Studios",
+            "detalle": "La usé de forma puntual: ChatGPT, para scripting y soluciones pequeñas."
+        }
+    ],
     "habilidades": [
         {
             "categoria": "Cloud Platforms",
@@ -81,6 +95,17 @@
                 "Go",
                 "Java",
                 "Scala"
+            ]
+        },
+        {
+            "categoria": "AI-assisted Development",
+            "items": [
+                "Cursor",
+                "Claude",
+                "MCPs",
+                "Custom skills",
+                "ChatGPT",
+                "Gemini"
             ]
         },
         {

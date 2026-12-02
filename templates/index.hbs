@@ -108,6 +108,21 @@
             margin-right: 0.35rem;
         }
 
+        .ai-usage-list {
+            display: grid;
+            gap: 0.9rem;
+        }
+
+        .ai-usage-place {
+            margin: 0 0 0.2rem;
+            font-size: 1rem;
+            font-weight: 700;
+        }
+
+        .ai-usage-item p {
+            margin: 0;
+        }
+
         /* PDF Generation Styles */
         @media print {
             body {
@@ -400,9 +415,27 @@
                     <span class="icon-holder"><i class="fa-solid fa-user"></i></span>{{ui.careerProfile}}
                 </h2>
                 <div class="summary no-break">
-                    <p>{{descripcion}}</p>
+                    {{#each descripcionParrafos}}
+                    <p>{{this}}</p>
+                    {{/each}}
                 </div>
             </section>
+
+            {{#if usoIa}}
+            <section class="section ai-usage-section no-break">
+                <h2 class="section-title no-break">
+                    <span class="icon-holder"><i class="fa-solid fa-robot"></i></span>{{ui.aiUsage}}
+                </h2>
+                <div class="ai-usage-list no-break">
+                    {{#each usoIa}}
+                    <div class="ai-usage-item no-break">
+                        <h3 class="ai-usage-place">{{this.lugar}}</h3>
+                        <p>{{this.detalle}}</p>
+                    </div>
+                    {{/each}}
+                </div>
+            </section>
+            {{/if}}
 
             <section class="section experiences-section no-break">
                 <h2 class="section-title no-break">

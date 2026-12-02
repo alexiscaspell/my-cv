@@ -87,6 +87,7 @@ function labelsFor(lang) {
         languages: 'LANGUAGES',
         interests: 'INTERESTS',
         skills: 'TECHNICAL SKILLS',
+        aiUsage: 'AI usage',
         careerProfile: 'Career Profile',
         experiences: 'Experience',
         certificationsTitle: 'Certifications',
@@ -115,6 +116,7 @@ function labelsFor(lang) {
         languages: 'IDIOMAS',
         interests: 'INTERESES',
         skills: 'HABILIDADES TÉCNICAS',
+        aiUsage: 'Uso de IA',
         careerProfile: 'Perfil profesional',
         experiences: 'Experiencia',
         certificationsTitle: 'Certificaciones',
@@ -139,6 +141,7 @@ function prepareData(datos, lang) {
   data.isEn = lang === 'en';
   data.cvPdfFile = lang === 'en' ? 'cv-alexis-taberna.en.pdf' : 'cv-alexis-taberna.es.pdf';
   data.ui = labelsFor(lang);
+  data.descripcionParrafos = paragraphsFrom(data.descripcion);
 
   return data;
 }
@@ -280,6 +283,21 @@ function buildPdfCv(datos, lang, outPath) {
     writeSectionTitle(doc, labels.summary, { first: true });
     for (const paragraph of paragraphsFrom(data.descripcion)) {
       writeBody(doc, paragraph);
+    }
+
+    // AI usage
+    if (Array.isArray(data.usoIa) && data.usoIa.length) {
+      writeSectionTitle(doc, labels.aiUsage.toUpperCase());
+      data.usoIa.forEach((item, index) => {
+        ensureSpace(doc, 56);
+        if (index > 0) addSpace(doc, SPACE.betweenJobs);
+        doc.font(FONT.bold).fontSize(SIZE.body).text(item.lugar, {
+          width: contentWidth(doc),
+          lineGap: 0,
+        });
+        addSpace(doc, SPACE.jobToDates);
+        writeBody(doc, item.detalle);
+      });
     }
 
     // Experience
