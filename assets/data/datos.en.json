@@ -270,6 +270,12 @@
             "url": "https://www.credly.com/badges/c4d7d48c-b8a3-4182-b817-21f751293b98/public_url"
         },
         {
+            "nombre": "HashiCorp Certified: Terraform Associate (004)",
+            "emisor": "IBM Professional Certification",
+            "badge": "assets/images/badges/hashicorp-certified-terraform-associate-004.png",
+            "url": "https://www.credly.com/badges/257f58f9-1c80-48b7-95cf-2998d8085a97/public_url"
+        },
+        {
             "nombre": "Claude Certified Associate Foundations",
             "emisor": "Anthropic",
             "badge": "assets/images/badges/claude-associate-foundations.png",
